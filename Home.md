@@ -9,12 +9,12 @@ Activities:
 - [[Berlin|Berlin Activity]]
 
 Papers:
-- Integration of AdaptiveMD & Radical Pilot
-- AdaptiveMD for Adaptive Sampling
+- Integration of AdaptiveMD & Radical Pilot [[repository|https://github.com/jrossyra/ADMDRP-paper]]
+- AdaptiveMD Package for Adaptive Sampling [[repository|https://github.com/ClementiGroup/INCITE/AdaptiveMD-paper]]
 
 Reports:
-- INCITE Q5
-- INCITE Q4
-- INCITE Q3
+- INCITE Q5 [[draft|https://github.com/ClementiGroup/INCITE/Quarterly-Reports/Q5]]
+- INCITE Q4 [[report|report]]
+- INCITE Q3 [[report|report]]
 - INCITE Q2
 - INCITE Q1
