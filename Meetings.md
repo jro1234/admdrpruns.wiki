@@ -5,5 +5,5 @@
 - http://bit.ly/2rs8F5o
 
 ### Meetings
-- [[Call January 19, 2018|Minutes 01-19-2018]]
-- [[Call January 12, 2018|Minutes 01-12-2018]]
+- [[Call January 19, 2018|Meeting 01-19-2018]]
+- [[Call January 12, 2018|Meetign 01-12-2018]]
