@@ -1,6 +1,9 @@
 Welcome to the admdrpruns wiki! 
 
-This page is used to coordinate work in our effort to have the Radical Cybertools Stack execute AdaptiveMD tasks. We are currently implementing a software model that integrates AdaptiveMD as a workflow generator, with tasks handled by Radical Pilot. 
+This page is used to coordinate work in our effort to have the Radical Cybertools Stack execute AdaptiveMD tasks. We are currently implementing a software model that integrates AdaptiveMD as a workflow generator, with tasks handled by Radical Pilot. Everything is (somewhat to very) specific to using the Titan supercomputer. 
+
+Package:
+The [[code|https://github.com/jrossyra/admdrpruns/]] in this repository is used to install the integrated AdaptiveMD-Radical Pilot software stack, and create files used for workflow execution from a template. This repo is very light, and is intended to live in a separate location such as `/ccs/home/$USER/` than the actual execution environment, which may be `/lustre/atlas/proj-shared/bip149/$USER/admdrp/`. As part of the installation, the folder `runs` will be copied to the specified execution directory. `runs` contains all of the templates and scripts used to run a workflow. The file `runmaker.py` is fed potentially many options, and it prints files used to execute a workflow in `admdrpruns
 
 Activities:
 - [[ORNL|ORNL Activity]]
