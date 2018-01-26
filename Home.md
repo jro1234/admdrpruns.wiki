@@ -18,6 +18,8 @@ Activities:
 - [[Rice|Rice Activity]]
 - [[Berlin|Berlin Activity]]
 
+Planning:
+
 Papers:
 - Integration of AdaptiveMD & Radical Pilot [[repository|https://github.com/jrossyra/ADMDRP-paper]]
 - AdaptiveMD Package for Adaptive Sampling [[repository|https://github.com/ClementiGroup/INCITE/AdaptiveMD-paper]]
