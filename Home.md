@@ -8,6 +8,8 @@ The [[code|https://github.com/jrossyra/admdrpruns/]] in this repository is used 
 Usage:  
 `runs` contains all of the templates and scripts used to run a workflow. The file `runmaker.py` in `runs` is fed potentially many options, and it prints files used to execute a workflow in `runs/runs/[run_name]`. See the [[README|https://github.com/jrossyra/admdrpruns/blob/master/README.md]] for more details on this. From there, the user moves to the execution directory and runs the workflow with `sh run_admdrp.sh`
 
+[[Meetings|Meetings]] are scheduled for friday, 9am EST. Use (http://bit.ly/adaptivemd) to join the video conference on Google Hangouts.
+
 Activities:
 - [[ORNL|ORNL Activity]]
 - [[Rutgers|Rutgers Activity]]
