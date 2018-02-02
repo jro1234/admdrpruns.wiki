@@ -14,6 +14,7 @@ Activities:
 - [[Berlin|Berlin Activity]]
 
 Planning:
+- [[Use Case Document|https://docs.google.com/document/d/1UXcyoNa7GFvSqoNBhmhX9yXXMoKG9NQMaEgnJfoTPOY/edit#]]. This was made for planning long-term sustainable software solution, but is germane to the current workflow model. 
 
 Papers:
 - Integration of AdaptiveMD & Radical Pilot [[repository|https://github.com/jrossyra/ADMDRP-paper]]
