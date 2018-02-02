@@ -4,8 +4,8 @@ This page is used to coordinate work in our effort to have the Radical Cybertool
 
 
 [[Meetings|Meetings]]:  
-Scheduled for friday, 10am EST.  
-http://bit.ly/adaptivemd  to join the video conference on Google Hangouts.
+ * Fridays, 10-11am EST.  
+ * http://bit.ly/adaptivemd  to join the video conference.
 
 Activities:
 - [[ORNL|ORNL Activity]]
