@@ -5,7 +5,7 @@
 - http://bit.ly/adaptivemd
 
 ### Meetings
-- [[April 20, 2018|Meeting 04-18-2018]]
+- [[April 20, 2018|Meeting 04-20-2018]]
 - [[April 6, 2018|Meeting 04-06-2018]]
 - [[March 23, 2018|Meeting 03-23-2018]]
 - [[March 16, 2018|Meeting 03-16-2018]]
